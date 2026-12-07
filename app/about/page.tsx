@@ -6,7 +6,7 @@ import AboutPageClient from "@/components/pages/AboutPageClient";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Performance marketing agency combining ruthless analytical media buying with high-volume creative production in Jakarta.",
+    "Meet Adsvar Digital in Jakarta — a performance marketing agency combining analytical media buying with an in-house creative production engine.",
   keywords: [
     "About Adsvar",
     "Adsvar Digital Agency",

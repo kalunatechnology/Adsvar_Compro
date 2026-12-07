@@ -8,7 +8,7 @@ export default function BottomBar() {
       <div className="w-full max-w-[1520px] mx-auto flex flex-col sm:flex-row items-center justify-between">
         {/* Kiri: Copyright Text */}
         <div className="flex items-center text-[#A1A1AA] text-[12px] font-medium tracking-wide mb-3 sm:mb-0">
-          <span>© 2026 AdsVar Digital</span>
+          <span>© 2026 Adsvar Digital</span>
         </div>
 
       {/* Kanan: Social & Contact Icons */}

@@ -119,25 +119,25 @@ function CtaButtonSvg({ className = "" }: { className?: string }) {
 
 const NAV_ITEMS = [
   {
-    href: "#layanan",
+    href: "/services",
     label: "Services",
     viewBox: "687.12 55.664 64.364 16.016",
     d: NAV_PATHS.services,
   },
   {
-    href: "#harga",
+    href: "/packages",
     label: "Packages",
     viewBox: "820.888 55.664 69.564 16.016",
     d: NAV_PATHS.packages,
   },
   {
-    href: "#portofolio",
+    href: "/portfolio",
     label: "Work",
     viewBox: "963.704 55.664 40.376 16.016",
     d: NAV_PATHS.work,
   },
   {
-    href: "#tentang",
+    href: "/about",
     label: "About",
     viewBox: "1073.72 55.664 46.2 16.016",
     d: NAV_PATHS.about,

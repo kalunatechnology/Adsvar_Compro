@@ -81,7 +81,7 @@ export default function HeroSection({ stats = [], onOpenContact }: HeroSectionPr
             <div className="w-[36px] h-[36px] rounded-full overflow-hidden relative z-30 shadow-[0_0_12px_rgba(0,0,0,0.5)] border-2 border-black">
               <Image
                 src="/avatars/avatar-1.png"
-                alt="Client 1"
+                alt="PorTres Padel Arena — Adsvar Client"
                 width={72}
                 height={72}
                 className="w-full h-full object-cover object-top"
@@ -90,7 +90,7 @@ export default function HeroSection({ stats = [], onOpenContact }: HeroSectionPr
             <div className="w-[36px] h-[36px] rounded-full overflow-hidden relative z-20 shadow-[0_0_12px_rgba(0,0,0,0.5)] border-2 border-black">
               <Image
                 src="/avatars/avatar-2.png"
-                alt="Client 2"
+                alt="SIRNAS Padel Jawa Tengah — Adsvar Client"
                 width={72}
                 height={72}
                 className="w-full h-full object-cover object-top"
@@ -99,7 +99,7 @@ export default function HeroSection({ stats = [], onOpenContact }: HeroSectionPr
             <div className="w-[36px] h-[36px] rounded-full overflow-hidden relative z-10 shadow-[0_0_12px_rgba(0,0,0,0.5)] border-2 border-black">
               <Image
                 src="/avatars/avatar-3.png"
-                alt="Client 3"
+                alt="Acintya Kebaya — Adsvar Client"
                 width={72}
                 height={72}
                 className="w-full h-full object-cover object-top"

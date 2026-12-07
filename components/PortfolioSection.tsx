@@ -13,6 +13,7 @@ export interface PortfolioSectionProps {
   headingWhite?: string;
   headingMuted?: string;
   subheading?: string;
+  headingAs?: "h1" | "h2";
 }
 
 const CATEGORIES = [
@@ -37,6 +38,7 @@ export default function PortfolioSection({
   headingWhite = "Numbers we're ",
   headingMuted = "proud of.",
   subheading = "Every campaign is judged by what it delivers: sales, leads, and the profit left over.",
+  headingAs: HeadingTag = "h2",
 }: PortfolioSectionProps) {
   const [activeTab, setActiveTab] = useState("All");
   const [detailProject, setDetailProject] = useState<Project | null>(null);
@@ -70,10 +72,10 @@ export default function PortfolioSection({
 
         {/* Bar 2: Split Section Header */}
         <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4 mb-8">
-          <h2 className="text-2xl sm:text-3xl lg:text-[36px] font-semibold tracking-[-0.025em] leading-[1.12]">
+          <HeadingTag className="text-2xl sm:text-3xl lg:text-[36px] font-semibold tracking-[-0.025em] leading-[1.12]">
             <span className="text-white">{headingWhite}</span>
             <span className="text-[#7D7D8C]">{headingMuted}</span>
-          </h2>
+          </HeadingTag>
           <p className="text-[12px] sm:text-[13px] text-[#8B8B97] leading-[1.6] lg:max-w-[320px] font-normal">
             {subheading}
           </p>

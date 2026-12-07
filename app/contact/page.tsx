@@ -5,7 +5,7 @@ import ContactPageClient from "@/components/pages/ContactPageClient";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Get in touch with Adsvar performance marketing team, request partnership proposals, or connect with our media buying leads.",
+    "Contact Adsvar Digital in Jakarta for Meta Ads, Google Ads, TikTok, GMV Max, and Shopee Ads proposals or direct strategy consultations.",
   keywords: [
     "Contact Adsvar",
     "Adsvar phone number",

@@ -38,12 +38,10 @@ export default function PackagesPageClient({ initialPlans }: PackagesPageClientP
       <Navbar onOpenContact={() => handleOpenConsultation("Book a Free Consultation")} />
 
       <main className="pt-24 lg:pt-28">
-        <h1 className="sr-only">
-          Pricing &amp; Packages — Transparent Monthly Performance Ad Management | Adsvar
-        </h1>
-
         <PricingSection
           plans={initialPlans}
+          headingAs="h1"
+          heading="Pricing & Packages — Pick your track. Scale at your pace."
           selectedPlatform={selectedPlatform}
           onSelectPlatform={setSelectedPlatform}
           onOpenContact={(plan, cycle) => handleOpenPackage(plan, cycle || "monthly")}

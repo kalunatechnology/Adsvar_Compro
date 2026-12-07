@@ -32,10 +32,10 @@ const SECTIONS = {
   },
   about: {
     path: "/about",
-    title: "About Adsvar",
+    title: "About Us",
     type: "AboutPage",
     description:
-      "Performance marketing agency combining ruthless analytical media buying with high-volume creative production in Jakarta.",
+      "Meet Adsvar Digital in Jakarta — a performance marketing agency combining analytical media buying with an in-house creative production engine.",
     ancestors: [] as { name: string; path: string }[],
   },
   consultation: {

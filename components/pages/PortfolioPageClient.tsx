@@ -28,12 +28,11 @@ export default function PortfolioPageClient({ initialProjects }: PortfolioPageCl
       <Navbar onOpenContact={() => handleOpenConsultation(null, "Book a Free Consultation")} />
 
       <main className="pt-24 lg:pt-28">
-        <h1 className="sr-only">
-          Work &amp; Case Studies — Verified Client Track Records &amp; Scaling Results | Adsvar
-        </h1>
-
         <PortfolioSection
           initialProjects={initialProjects}
+          headingAs="h1"
+          headingWhite="Work & Case Studies — "
+          headingMuted="Numbers we're proud of."
           onOpenContact={(project) => handleOpenConsultation(project)}
         />
       </main>

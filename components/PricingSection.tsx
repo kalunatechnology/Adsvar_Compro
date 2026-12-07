@@ -25,6 +25,7 @@ export interface PricingSectionProps {
   eyebrow?: string;
   heading?: string;
   subheading?: string;
+  headingAs?: "h1" | "h2";
 }
 
 export type PlatformKey = "Meta" | "Google" | "TikTok" | "GMV Max" | "Shopee";
@@ -579,6 +580,7 @@ export default function PricingSection({
   eyebrow = "PACKAGES",
   heading = "Pick your track. Scale at your pace.",
   subheading = "Already have your own content? Go Ads Only. Want us to make it for you? Choose Ads + Content.",
+  headingAs: HeadingTag = "h2",
 }: PricingSectionProps) {
   const [internalPlatform, setInternalPlatform] = useState<PlatformKey>("Meta");
   const activePlatform = selectedPlatform || internalPlatform;
@@ -626,9 +628,9 @@ export default function PricingSection({
 
         {/* Section Heading & Subtitle */}
         <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4 mb-10">
-          <h2 className="text-2xl sm:text-3xl lg:text-[36px] font-semibold text-white tracking-[-0.025em] leading-[1.12]">
+          <HeadingTag className="text-2xl sm:text-3xl lg:text-[36px] font-semibold text-white tracking-[-0.025em] leading-[1.12]">
             {heading}
-          </h2>
+          </HeadingTag>
           <p className="text-[12px] sm:text-[13px] text-[#8B8B97] leading-[1.6] lg:max-w-[420px] font-normal">
             {subheading}
           </p>

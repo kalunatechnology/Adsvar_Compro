@@ -60,11 +60,6 @@ export type BreadcrumbItem = {
 export function buildBreadcrumbJsonLd(items?: BreadcrumbItem[]) {
   const defaultItems: BreadcrumbItem[] = [
     { name: "Home", path: "/" },
-    { name: "Services", path: "/services" },
-    { name: "Pricing & Packages", path: "/packages" },
-    { name: "Work & Case Studies", path: "/portfolio" },
-    { name: "About Adsvar", path: "/about" },
-    { name: "Free Ads Audit", path: "/consultation" },
   ];
 
   const sourceItems = items && items.length > 0 ? items : defaultItems;
@@ -332,7 +327,6 @@ export function buildFullGraphJsonLd() {
         description: "Primary site navigation structure for Adsvar Digital",
         itemListElement: buildSiteNavigationElementJsonLd(),
       },
-      buildBreadcrumbJsonLd(),
     ],
   };
 }

@@ -22,20 +22,16 @@ export default function ConsultationPageClient() {
       <Navbar onOpenContact={() => handleOpenConsultation("Book a Free Consultation")} />
 
       <main className="pt-28 pb-16 px-4 sm:px-6 lg:px-[5%] max-w-[1520px] mx-auto">
-        <h1 className="sr-only">
-          Free Ads Audit &amp; Growth Consultation — Adsvar Digital Agency
-        </h1>
-
         <div className="max-w-4xl mx-auto text-center mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FF5500]/10 border border-[#FF5500]/25 text-[#FF5500] text-xs font-semibold tracking-wider uppercase mb-6">
             <AdsvarEmblem className="h-3 w-auto" />
-            <span>Zero-Cost Strategy Session</span>
+            <span>Free Ads Audit · Adsvar</span>
           </div>
 
-          <h2 className="text-3xl sm:text-5xl lg:text-6xl font-bold text-white tracking-tight leading-[1.12] mb-6">
+          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold text-white tracking-tight leading-[1.12] mb-6">
             Your ads are running. <br />
             <span className="text-[#FF5500]">Are they generating profit?</span>
-          </h2>
+          </h1>
 
           <p className="text-base sm:text-lg text-[#A1A1AA] max-w-2xl mx-auto leading-relaxed mb-8">
             Get an exhaustive ad account audit, waste spend breakdown, and customized 90-day scaling roadmap from our senior media buyers. No obligations, zero lock-in.

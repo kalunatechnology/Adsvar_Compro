@@ -13,6 +13,7 @@ export interface ServicesSectionProps {
   eyebrow?: string;
   heading?: string;
   subheading?: string;
+  headingAs?: "h1" | "h2";
 }
 
 const PLATFORM_SLUG_MAP: Record<string, "Meta" | "Google" | "TikTok" | "GMV Max" | "Shopee"> = {
@@ -103,6 +104,7 @@ export default function ServicesSection({
   eyebrow = "ADSVAR ADVANTAGE",
   heading = "One Creative Engine Solution.",
   subheading = "Most agencies only run the ads and leave the creative to you. At Adsvar, both live under one roof.",
+  headingAs: HeadingTag = "h2",
 }: ServicesSectionProps) {
   // Use provided services if available and matches the 5 platforms, otherwise use DEFAULT_SERVICES
   const displayServices =
@@ -137,9 +139,9 @@ export default function ServicesSection({
 
         {/* Section Header Bar 2: Two-Column Header (Left Heading + Right Paragraph) */}
         <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4 mb-9">
-          <h2 className="text-2xl sm:text-3xl lg:text-[36px] font-semibold text-white tracking-[-0.025em] leading-[1.12]">
+          <HeadingTag className="text-2xl sm:text-3xl lg:text-[36px] font-semibold text-white tracking-[-0.025em] leading-[1.12]">
             {heading}
-          </h2>
+          </HeadingTag>
           <p className="text-[12px] sm:text-[13px] text-[#8B8B97] leading-[1.6] lg:max-w-[340px] font-normal">
             {subheading}
           </p>

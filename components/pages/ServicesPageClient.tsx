@@ -45,12 +45,10 @@ export default function ServicesPageClient({
       <Navbar onOpenContact={() => handleOpenConsultation(null, "Book a Free Consultation")} />
 
       <main className="pt-24 lg:pt-28">
-        <h1 className="sr-only">
-          Services — Full-Funnel Performance Advertising &amp; Creative Engine | Adsvar
-        </h1>
-
         <ServicesSection
           services={initialServices}
+          headingAs="h1"
+          heading="Services — Performance Ads & Creative Engine."
           onOpenContact={(service) => handleOpenConsultation(service, service?.name)}
           onSelectPlatform={(platform) => setSelectedPlatform(platform)}
         />
