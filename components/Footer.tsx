@@ -1,6 +1,8 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
+import { SITE_NAVIGATION_ITEMS } from "@/lib/seo";
 
 interface FooterProps {
   onOpenContact?: () => void;
@@ -11,7 +13,7 @@ export default function Footer({ onOpenContact }: FooterProps) {
     <footer 
       id="tentang"
       aria-label="About Us and Adsvar Contact"
-      className="relative w-full bg-[#111116] py-16 lg:py-24 px-4 sm:px-6 lg:px-[5%] flex items-center justify-center overflow-hidden"
+      className="relative w-full bg-[#111116] py-16 lg:py-24 px-4 sm:px-6 lg:px-[5%] flex flex-col items-center justify-center overflow-hidden"
       style={{
         backgroundImage: "url('/background_cta.svg')",
         backgroundSize: "cover",
@@ -143,6 +145,28 @@ export default function Footer({ onOpenContact }: FooterProps) {
             
           </div>
         </div>
+      </div>
+
+      {/* Navigasi Internal Sitelinks untuk SEO & Kemudahan Akses */}
+      <div className="relative z-10 w-full max-w-[1520px] mx-auto mt-12 pt-8 border-t border-[#33333C]/80 flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <nav
+          aria-label="Footer Navigation"
+          className="flex flex-wrap items-center gap-x-6 gap-y-3"
+        >
+          {SITE_NAVIGATION_ITEMS.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="text-[13.5px] text-[#A1A1AA] hover:text-[#FF5500] transition-colors font-medium"
+            >
+              {item.name}
+            </Link>
+          ))}
+        </nav>
+
+        <p className="text-[12.5px] text-[#71717A]">
+          © {new Date().getFullYear()} Adsvar Digital. All rights reserved.
+        </p>
       </div>
     </footer>
   );
