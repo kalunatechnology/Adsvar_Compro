@@ -71,6 +71,7 @@ export default function HomePageClient({
           services={initialServices}
           onOpenContact={(service) => handleOpenConsultation(service)}
           onSelectPlatform={(platform) => setSelectedPlatform(platform)}
+          showDirectoryLinks
         />
 
         {/* 4. Pricing Matrix Section with Choose this package pop up tailored for CRM */}
@@ -86,6 +87,7 @@ export default function HomePageClient({
         <PortfolioSection
           initialProjects={initialProjects}
           onOpenContact={(project) => handleOpenConsultation(project)}
+          showViewAllLink
         />
       </main>
 

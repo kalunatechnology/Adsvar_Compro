@@ -135,13 +135,9 @@ export default function RootLayout({
 
   return (
     <html lang="en" className={`${funnelDisplay.variable} ${readexPro.variable} dark`}>
-      <head>
-        <link rel="manifest" href="/manifest.webmanifest" />
-
+      <body className="min-h-screen bg-[#08080C] text-[#F3F4F6] selection:bg-[#FF5500] selection:text-white font-sans">
         {/* Entity-First Schema.org Structured Data */}
         <JsonLd id="adsvar-schema-graph" data={structuredData} />
-      </head>
-      <body className="min-h-screen bg-[#08080C] text-[#F3F4F6] selection:bg-[#FF5500] selection:text-white font-sans">
         {children}
       </body>
     </html>

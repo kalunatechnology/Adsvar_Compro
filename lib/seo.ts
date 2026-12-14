@@ -26,10 +26,10 @@ export const SITE_NAVIGATION_ITEMS = [
       "Explore verified client track records, real revenue scaling, and high-converting creative case studies across top brands.",
   },
   {
-    name: "About Adsvar",
+    name: "About Us",
     href: "/about",
     description:
-      "Performance marketing agency combining ruthless analytical media buying with high-volume creative production in Jakarta.",
+      "Meet Adsvar Digital in Jakarta — a performance marketing agency combining analytical media buying with an in-house creative production engine.",
   },
   {
     name: "Free Ads Audit",
@@ -276,8 +276,7 @@ export function buildOfferCatalogJsonLd() {
 }
 
 /**
- * Builds WebSite Schema with publisher connection, hasPart sitelinks mapping,
- * and SearchAction Sitelinks Searchbox (Google & Apple enterprise standard).
+ * Builds WebSite Schema with publisher connection and hasPart sitelinks mapping.
  */
 export function buildWebSiteJsonLd() {
   return {
@@ -292,14 +291,6 @@ export function buildWebSiteJsonLd() {
       "@id": `${BRAND.url}/#organization`,
     },
     inLanguage: "en-US",
-    potentialAction: {
-      "@type": "SearchAction",
-      target: {
-        "@type": "EntryPoint",
-        urlTemplate: `${BRAND.url}/?q={search_term_string}`,
-      },
-      "query-input": "required name=search_term_string",
-    },
     hasPart: SITE_NAVIGATION_ITEMS.map((item) => ({
       "@type": "WebPage",
       "@id": `${BRAND.url}${item.href}#webpage`,
@@ -320,13 +311,6 @@ export function buildFullGraphJsonLd() {
       buildOrganizationJsonLd(),
       buildWebSiteJsonLd(),
       ...buildSiteNavigationElementJsonLd(),
-      {
-        "@type": "ItemList",
-        "@id": `${BRAND.url}/#sitelinks`,
-        name: "Adsvar Primary Sitelinks",
-        description: "Primary site navigation structure for Adsvar Digital",
-        itemListElement: buildSiteNavigationElementJsonLd(),
-      },
     ],
   };
 }

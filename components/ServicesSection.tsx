@@ -2,6 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { ArrowDownRight, ArrowRight } from "lucide-react";
 import type { Service } from "@/lib/types";
 import AdsvarEmblem from "@/components/AdsvarEmblem";
@@ -14,6 +15,7 @@ export interface ServicesSectionProps {
   heading?: string;
   subheading?: string;
   headingAs?: "h1" | "h2";
+  showDirectoryLinks?: boolean;
 }
 
 const PLATFORM_SLUG_MAP: Record<string, "Meta" | "Google" | "TikTok" | "GMV Max" | "Shopee"> = {
@@ -105,6 +107,7 @@ export default function ServicesSection({
   heading = "One Creative Engine Solution.",
   subheading = "Most agencies only run the ads and leave the creative to you. At Adsvar, both live under one roof.",
   headingAs: HeadingTag = "h2",
+  showDirectoryLinks = false,
 }: ServicesSectionProps) {
   // Use provided services if available and matches the 5 platforms, otherwise use DEFAULT_SERVICES
   const displayServices =
@@ -206,10 +209,28 @@ export default function ServicesSection({
         </div>
 
         {/* Baris Tambahan di Bawah Kartu */}
-        <div className="mt-8 pt-6 border-t border-white/[0.06] text-center sm:text-left">
+        <div className="mt-8 pt-6 border-t border-white/[0.06] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-center sm:text-left">
           <p className="text-[12.5px] sm:text-[13px] text-[#A1A1AA] leading-relaxed">
             <span className="text-white font-semibold">Your account, your data.</span> Ad accounts, pixels, and all your data stay under your business name, even if we stop working together.
           </p>
+          {showDirectoryLinks && (
+            <div className="flex items-center justify-center sm:justify-end gap-5 shrink-0">
+              <Link
+                href="/services"
+                className="text-[12.5px] font-semibold text-white hover:text-[#FF5500] transition-colors inline-flex items-center gap-1.5"
+              >
+                <span>Explore Services</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+              <Link
+                href="/packages"
+                className="text-[12.5px] font-semibold text-[#A1A1AA] hover:text-[#FF5500] transition-colors inline-flex items-center gap-1.5"
+              >
+                <span>Pricing &amp; Packages</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+            </div>
+          )}
         </div>
       </div>
     </section>

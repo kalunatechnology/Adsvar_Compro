@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import type { Project } from "@/lib/types";
 import ProjectDetailModal from "@/components/ProjectDetailModal";
@@ -14,6 +15,7 @@ export interface PortfolioSectionProps {
   headingMuted?: string;
   subheading?: string;
   headingAs?: "h1" | "h2";
+  showViewAllLink?: boolean;
 }
 
 const CATEGORIES = [
@@ -39,6 +41,7 @@ export default function PortfolioSection({
   headingMuted = "proud of.",
   subheading = "Every campaign is judged by what it delivers: sales, leads, and the profit left over.",
   headingAs: HeadingTag = "h2",
+  showViewAllLink = false,
 }: PortfolioSectionProps) {
   const [activeTab, setActiveTab] = useState("All");
   const [detailProject, setDetailProject] = useState<Project | null>(null);
@@ -176,6 +179,30 @@ export default function PortfolioSection({
             );
           })}
         </div>
+
+        {showViewAllLink && (
+          <div className="mt-8 pt-6 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p className="text-[12.5px] sm:text-[13px] text-[#A1A1AA]">
+              Want to see more campaign breakdowns and creative results?
+            </p>
+            <div className="flex items-center gap-5 shrink-0">
+              <Link
+                href="/portfolio"
+                className="text-[12.5px] font-semibold text-white hover:text-[#FF5500] transition-colors inline-flex items-center gap-1.5"
+              >
+                <span>Work &amp; Case Studies</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+              <Link
+                href="/consultation"
+                className="text-[12.5px] font-semibold text-[#A1A1AA] hover:text-[#FF5500] transition-colors inline-flex items-center gap-1.5"
+              >
+                <span>Free Ads Audit</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+            </div>
+          </div>
+        )}
       </div>
 
       <ProjectDetailModal
